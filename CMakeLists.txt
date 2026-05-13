@@ -6,7 +6,7 @@ else()
   elseif(CMAKE_MAJOR_VERSION EQUAL 3 AND CMAKE_MINOR_VERSION LESS 10)
     cmake_minimum_required(VERSION 3.6)
   else()
-    cmake_minimum_required(VERSION 3.10)
+    cmake_minimum_required(VERSION 3.10...3.31)
   endif()
 endif()
 
